@@ -1,0 +1,62 @@
+const BLOCKED_PHRASES = [
+    'nai milega', 'nahi milega', 'nhi milega', 'na milega',
+    'nai dunga', 'nahi dunga', 'nhi dunga', 'na dunga',
+    'nai dungi', 'nahi dungi', 'nhi dungi', 'na dungi',
+    'nhi dena', 'nahi dena', 'nahi party dunga', 'nhi party dunga',
+    'na party dunga', 'no party dunga', 'party nhi dunga', 'party nahi dunga',
+    'party nhi', 'party nahi', 'party nai', 'no party', 'not giving',
+    'nahi karunga', 'nhi karunga', 'nahi karungi', 'nhi karungi',
+    'nahi hoga', 'nhi hoga', 'nahi ho payega', 'nhi ho payega',
+    'nahi mil sakta', 'nhi mil sakta', 'cancel kar', 'cancel karo',
+    'rehne de', 'rehne do', 'rehnedo', 'chhod de', 'chhod do',
+    'mana kar raha', 'mana kar rahi', 'mana kar', 'mana hai',
+    'mat karo', 'mat kar', 'mat bol', 'mat puch', 'mat maang',
+    'paise nahi', 'paise nhi', 'paise nai', 'paisa nahi', 'paisa nhi',
+    'budget nahi', 'budget nhi', 'broke hu', 'garib hu', 'gareeb hu',
+    'kanjoos', 'udhar nahi', 'udhar nhi', 'busy hu', 'busy hun',
+    'time nahi', 'time nhi', 'waqt nahi', 'waqt nhi', 'free nahi', 'free nhi',
+    'kaam hai', 'bahar ja raha', 'bahar jana hai', 'dekhta hu', 'dekhte hai',
+    'sochta hu', 'sochte hai', 'dekha jayega', 'baad mein', 'baad me',
+    'kal dunga', 'kal dungi', 'kal denge', 'kal denga', 'agla saal', 'agle saal',
+    'next year', 'next time', 'maybe later', 'some other time', 'not today',
+    'not now', 'not interested', 'cant make it', 'cannot make it', "can't make it",
+    'mood nahi', 'mood nhi', 'mood nai', 'mann nahi', 'man nahi', 'mann nhi',
+    'ghar pe', 'ghar par', 'apne ghar', 'bhaag ja', 'bhag ja', 'nikal',
+    'bhul ja', 'bhool ja', 'sapne mein', 'sapne me', 'kuch nahi', 'kuch nhi',
+    'kabhi nhi', 'kabhi nahi', 'bilkul nahi', 'bilkul nhi', 'sochunga', 'batata hu',
+    'nhibatunga', 'nhi batunga', 'nahi batunga', 'nhi bataunga',
+    'nahi bataunga', 'nhibataunga', 'name nhi likhuga', 'name nhi likhunga',
+    'naam nhi likhuga', 'naam nhi likhunga', 'name nahi likhunga',
+    'naam nahi likhunga', 'name nhi bataunga', 'naam nhi bataunga',
+    'no name', 'mera naam nhi', 'kyu batau', 'kyun batau',
+    'tera baap', 'tera papa', 'teri maa', 'tera dad', 'tera father',
+    'tumhara baap', 'tujhse bada', 'apna baap', 'tera dada', 'tera bhai'
+];
+
+const BLOCKED_WORDS = [
+    'nai', 'nhi', 'nahi', 'na', 'no', 'nope', 'never', 'cancel', 'mat',
+    'milega', 'milegi', 'milta', 'milti', 'party', 'prty', 'part',
+    'mana', 'kal', 'parso', 'baad', 'later', 'tomorrow', 'busy',
+    'broke', 'skip', 'sorry', 'pass', 'none', 'nothing', 'zero',
+    'kuchnhi', 'nopes', 'nah', 'nay', 'ghar', 'moodless',
+    'sochunga', 'dekhenge', 'maybe', 'perhaps', 'unlikely', 'forget',
+    'bc', 'mc', 'bkl', 'mkc', 'bkm', 'chutiya', 'chutiye', 'chut',
+    'gandu', 'gaandu', 'madarchod', 'behenchod', 'bhenchod', 'bhosdi',
+    'bhosdike', 'bhosdiwala', 'harami', 'haramzada', 'kutta', 'kutte',
+    'kutti', 'kamina', 'kamine', 'saala', 'sala', 'saali', 'randi',
+    'lodu', 'laudu', 'lund', 'jhaat', 'jhatu', 'chinal', 'dalla',
+    'suar', 'ullu', 'gadha', 'gadhe', 'bevakoof', 'pagal', 'nalayak',
+    'nikamma', 'kamzor', 'ghatiya', 'bakwas', 'tatti', 'hagna',
+    'fuck', 'fucking', 'fucker', 'shit', 'shitty', 'bitch', 'ass',
+    'asshole', 'bastard', 'dick', 'cock', 'pussy', 'cunt', 'whore',
+    'slut', 'damn', 'crap', 'idiot', 'stupid', 'moron', 'dumb',
+    'dumbass', 'loser', 'jerk', 'retard', 'wtf', 'stfu', 'mf', 'sob'
+];
+
+const RELATIVE_WORDS = [
+    'baap', 'bap', 'papa', 'dad', 'daddy', 'father', 'abba', 'pitaji',
+    'mummy', 'mumi', 'mom', 'mother', 'maa', 'ma', 'mata', 'ammi',
+    'bhai', 'bhaiya', 'brother', 'bro', 'behen', 'bahan', 'sister', 'sis', 'didi',
+    'chacha', 'chachi', 'mama', 'mami', 'tau', 'tai', 'fufa', 'bua', 'mausa', 'mausi',
+    'dada', 'dadi', 'nana', 'nani', 'beta', 'beti', 'putra', 'bhatija', 'bhanja'
+];

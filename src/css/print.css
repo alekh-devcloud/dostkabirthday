@@ -1,0 +1,39 @@
+@media print {
+    body {
+        background: #ffffff !important;
+    }
+    #hero,
+    .hearts-container,
+    #cardActions,
+    #devPromoFinal,
+    footer,
+    #quesHeaderArea,
+    #toastBox,
+    #soundBtn,
+    #volumeNotice,
+    #progressTrack {
+        display: none !important;
+    }
+    #question-section {
+        min-height: auto !important;
+        padding: 0 !important;
+    }
+    .glass-card {
+        background: transparent !important;
+        box-shadow: none !important;
+        border: none !important;
+        padding: 0 !important;
+    }
+    .vip-ticket {
+        -webkit-print-color-adjust: exact !important;
+        print-color-adjust: exact !important;
+        box-shadow: none !important;
+        margin: 24px auto !important;
+        max-width: 520px !important;
+        page-break-inside: avoid;
+    }
+    .ticket-notch-left,
+    .ticket-notch-right {
+        background: #ffffff !important;
+    }
+}
